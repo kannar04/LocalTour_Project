@@ -42,7 +42,7 @@
                 <button class="lt-btn lt-btn--primary lt-btn--block" type="submit">Đăng nhập</button>
             </form>
 
-            <p class="lt-auth__switch">Chưa có tài khoản đơn vị? Liên hệ quản trị viên LocalTour để được cấp tài khoản.</p>
+            <p class="lt-auth__switch">Chưa có tài khoản đơn vị? Liên hệ quản trị viên LocalTour để được cấp tài khoản.<br>Email: <a class="text-break" href="mailto:khoinguyen.31241020025@st.ueh.edu.vn">khoinguyen.31241020025@st.ueh.edu.vn</a></p>
             <p class="lt-auth__switch">Bạn là khách hàng? <a href="<?= e(url('/login')) ?>">Đăng nhập tài khoản khách hàng</a></p>
         </section>
     </div>

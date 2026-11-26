@@ -73,6 +73,7 @@ $focusField = array_key_first(array_diff_key($errors, ['form' => true])) ?? 'nam
 
             <p class="lt-auth__switch">Đã có tài khoản? <a href="<?= e($loginHref) ?>">Đăng nhập</a></p>
             <p class="lt-auth__switch">Bạn là đơn vị tổ chức tour? <a href="<?= e(url('/host/login')) ?>">Đăng nhập đơn vị tổ chức</a></p>
+            <p class="lt-auth__switch">Muốn trở thành đơn vị tổ chức tour? Liên hệ LocalTour qua email <a class="text-break" href="mailto:khoinguyen.31241020025@st.ueh.edu.vn">khoinguyen.31241020025@st.ueh.edu.vn</a></p>
 
             <div class="lt-auth__guest">
                 <p class="lt-auth__divider"><span>hoặc</span></p>
