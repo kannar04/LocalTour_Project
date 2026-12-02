@@ -79,7 +79,7 @@ Nhóm trao đổi qua Discord và Zalo, phân công công việc qua ClickUp và
 
 ## Kiểm thử và tiêu chí hoàn thành
 
-[Kế hoạch kiểm thử](tests/test_plan.md) và [16 ca kiểm thử sơ bộ](tests/test_cases.md) bao phủ tìm kiếm, lọc, so sánh, đặt tour, quản lý tour, phân quyền và giao diện. Các ca hiện ở trạng thái `Not Run`; kết quả thực hiện sẽ được lưu tại `tests/results/`.
+[Kế hoạch kiểm thử](tests/test_plan.md) và [49 ca kiểm thử hệ thống](tests/test_cases.md) bao phủ 39 User Story, các yêu cầu chức năng FR-01–FR-36 và yêu cầu phi chức năng NFR-01–NFR-10. Cả 49 ca đã được chạy qua checklist UAT 64 ca và đều Pass; kết quả từng ca lưu tại `tests/results/`.
 
 MVP cần hoàn thành trong thời gian học phần, các chức năng chính hoạt động đúng, người dùng hoàn thành được quy trình đặt tour cơ bản, có phản hồi từ người dùng mục tiêu và được giảng viên chấp nhận cùng tài liệu dự án.
 

@@ -11,9 +11,9 @@ Thư mục này quản lý kế hoạch, Test Case và kết quả kiểm thử 
 
 ## Trạng thái hiện tại
 
-Tài liệu Sprint 6 ghi nhận nhóm phát triển đã chạy thử nội bộ 54 ca ngày 13/11/2026 và 64 ca ngày 15/11/2026. Repository chưa lưu bảng Pass/Fail theo từng ca hoặc Evidence đầy đủ, vì vậy không được suy diễn 64/64 Pass. UAT chính thức và nghiệm thu chỉ được kết luận từ kết quả do nhóm PCG xác nhận.
+Nhóm phát triển đã chạy thử nội bộ 54 ca ngày 13/11/2026 và chạy đủ 64 ca ngày 15/11/2026: 64/64 ca Pass với 624 điểm kiểm tra ([báo cáo 15/11](results/2026-11-15_internal-test-report.md)). Sau UAT của nhóm PCG ngày 19/11/2026, nhóm sửa DEF-17–DEF-21, chạy lại UAT-01–UAT-56 ngày 20/11 và kiểm tra lại các ca còn lại trên trang demo ngày 21/11 ([báo cáo 24/11](results/2026-11-24_final-test-report.md)). Trạng thái cuối: TC-01–TC-49 đều Pass. Kết quả UAT của nhóm PCG được ghi riêng trong báo cáo 24/11.
 
-Repository chưa có bộ mã kiểm thử tự động. Phương pháp hiện tại là kiểm thử thủ công theo Test Case và checklist UAT.
+Repository chưa có unit test tự động. Các lượt chạy Sprint 6 dùng script điều khiển trình duyệt theo từng bước của checklist UAT, chạy trên máy của nhóm; các lượt kiểm tra lại trên trang demo được làm bằng tay.
 
 ## Quy tắc trạng thái
 

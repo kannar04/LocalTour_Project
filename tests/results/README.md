@@ -6,11 +6,14 @@ Thư mục này lưu báo cáo thực thi kiểm thử. Không lưu khóa bí m�
 
 | Tệp | Nội dung |
 |---|---|
-| [2026-11-15_internal-test-report.md](2026-11-15_internal-test-report.md) | Tổng hợp lần chạy thử nội bộ 64 ca ngày 15/11/2026 từ tài liệu Sprint 6 |
+| [2026-11-15_internal-test-report.md](2026-11-15_internal-test-report.md) | Lần chạy nội bộ đủ 64 ca ngày 15/11/2026: môi trường, kết quả từng ca, bước mô phỏng |
+| [2026-11-24_final-test-report.md](2026-11-24_final-test-report.md) | UAT của nhóm PCG ngày 19/11, lỗi DEF-17–DEF-21, chạy lại 20/11, kiểm tra lại 21/11, đo hiệu năng 24/11 và trạng thái cuối TC-01–TC-49 |
 
 ## 2. Cấu trúc Evidence
 
 Khi có Evidence thực tế, tạo thư mục `<YYYY-MM-DD>-<phạm-vi>/TC-xx/` và đặt tên tệp `TC-xx_<bước>_<mô-tả-ngắn>.<ext>`. Báo cáo lần chạy phải liên kết tương đối tới tệp đó.
+
+Ảnh chụp và log chi tiết của các lượt Sprint 6 được nhóm lưu ngoài repository vì có tài khoản thử và dữ liệu phiên; các báo cáo trên ghi kết quả từng ca.
 
 Không sao chép ảnh hướng dẫn sử dụng thành Evidence kiểm thử. Không tạo ảnh, log, thời gian, người chạy, commit hoặc Defect ID khi repository không có dữ liệu thực tế.
 
